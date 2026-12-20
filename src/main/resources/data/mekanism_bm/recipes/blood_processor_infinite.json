@@ -1,0 +1,31 @@
+{
+  "type": "mekanism_bm:upgrade",
+  "pattern": [
+    " S ",
+    "CPC",
+    " I "
+  ],
+  "key": {
+    "P": {
+      "item": "mekanism_bm:blood_processor_cosmic"
+    },
+    "I": {
+      "item": "mekanism_extras:infinite_tier_installer"
+    },
+    "S": {
+      "item": "bloodmagic:blankslate"
+    },
+    "C": {
+      "item": "mekanism_extras:infinite_control_circuit"
+    }
+  },
+  "result": {
+    "item": "mekanism_bm:blood_processor_infinite"
+  },
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "mekanism_extras"
+    }
+  ]
+}

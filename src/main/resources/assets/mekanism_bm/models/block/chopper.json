@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:block/block",
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "panel": "mekanism_bm:block/chopper"
+  },
+  "elements": [
+    {
+      "from": [
+        4,
+        6,
+        -0.015
+      ],
+      "to": [
+        12,
+        11,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            8,
+            5
+          ],
+          "texture": "#panel"
+        }
+      }
+    }
+  ]
+}

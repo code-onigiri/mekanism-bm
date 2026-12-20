@@ -1,0 +1,31 @@
+{
+  "type": "mekanism_bm:upgrade",
+  "pattern": [
+    " S ",
+    "CPC",
+    " I "
+  ],
+  "key": {
+    "P": {
+      "item": "mekanism_bm:blood_altar_factory_absolute"
+    },
+    "I": {
+      "item": "mekanism_extras:supreme_tier_installer"
+    },
+    "S": {
+      "item": "bloodmagic:blankslate"
+    },
+    "C": {
+      "item": "mekanism_extras:supreme_control_circuit"
+    }
+  },
+  "result": {
+    "item": "mekanism_bm:blood_altar_factory_supreme"
+  },
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "mekanism_extras"
+    }
+  ]
+}

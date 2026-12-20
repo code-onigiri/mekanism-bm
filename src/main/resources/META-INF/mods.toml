@@ -1,0 +1,46 @@
+modLoader="javafml"
+loaderVersion="[47,48)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="mekanism_bm"
+version="${version}"
+displayName="Mekanized Blood Magic"
+logoFile="Mekanized-Blood-Magic.png"
+authors="codeonigiri"
+description='''Automate Blood Magic with Mekanism factories and fluid networks.'''
+
+[[dependencies.mekanism_bm]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1]"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.mekanism_bm]]
+modId="forge"
+mandatory=true
+versionRange="[47.4,48)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.mekanism_bm]]
+modId="mekanism"
+mandatory=true
+versionRange="[10.4.16,10.5)"
+ordering="AFTER"
+side="BOTH"
+
+[[dependencies.mekanism_bm]]
+modId="mek_tier_lib"
+mandatory=true
+versionRange="[0.1.0,0.2)"
+ordering="AFTER"
+side="BOTH"
+
+[[dependencies.mekanism_bm]]
+modId="bloodmagic"
+mandatory=true
+versionRange="[3.3.8-50,3.4)"
+ordering="AFTER"
+side="BOTH"

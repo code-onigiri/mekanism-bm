@@ -1,0 +1,25 @@
+{
+  "type": "mekanism_bm:upgrade",
+  "pattern": [
+    " S ",
+    "CPC",
+    " I "
+  ],
+  "key": {
+    "P": {
+      "item": "mekanism_bm:blood_altar_factory_basic"
+    },
+    "I": {
+      "item": "mekanism:advanced_tier_installer"
+    },
+    "S": {
+      "item": "bloodmagic:blankslate"
+    },
+    "C": {
+      "item": "mekanism:advanced_control_circuit"
+    }
+  },
+  "result": {
+    "item": "mekanism_bm:blood_altar_factory_advanced"
+  }
+}

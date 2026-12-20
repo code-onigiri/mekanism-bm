@@ -1,0 +1,31 @@
+{
+  "type": "mekanism_bm:upgrade",
+  "pattern": [
+    " S ",
+    "CPC",
+    " I "
+  ],
+  "key": {
+    "P": {
+      "item": "mekanism_bm:blood_altar_factory_supreme_quantum"
+    },
+    "I": {
+      "item": "emextras:cosmic_dense_tier_installer"
+    },
+    "S": {
+      "item": "bloodmagic:blankslate"
+    },
+    "C": {
+      "item": "emextras:cosmic_dense_control_circuit"
+    }
+  },
+  "result": {
+    "item": "mekanism_bm:blood_altar_factory_cosmic_dense"
+  },
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "emextras"
+    }
+  ]
+}

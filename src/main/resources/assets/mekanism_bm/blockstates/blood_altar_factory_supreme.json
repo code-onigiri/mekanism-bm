@@ -1,0 +1,36 @@
+{
+  "variants": {
+    "facing=north,active=false": {
+      "model": "mekanism_bm:block/blood_altar_factory_supreme",
+      "y": 0
+    },
+    "facing=east,active=false": {
+      "model": "mekanism_bm:block/blood_altar_factory_supreme",
+      "y": 90
+    },
+    "facing=south,active=false": {
+      "model": "mekanism_bm:block/blood_altar_factory_supreme",
+      "y": 180
+    },
+    "facing=west,active=false": {
+      "model": "mekanism_bm:block/blood_altar_factory_supreme",
+      "y": 270
+    },
+    "facing=north,active=true": {
+      "model": "mekanism_bm:block/blood_altar_factory_supreme_active",
+      "y": 0
+    },
+    "facing=east,active=true": {
+      "model": "mekanism_bm:block/blood_altar_factory_supreme_active",
+      "y": 90
+    },
+    "facing=south,active=true": {
+      "model": "mekanism_bm:block/blood_altar_factory_supreme_active",
+      "y": 180
+    },
+    "facing=west,active=true": {
+      "model": "mekanism_bm:block/blood_altar_factory_supreme_active",
+      "y": 270
+    }
+  }
+}

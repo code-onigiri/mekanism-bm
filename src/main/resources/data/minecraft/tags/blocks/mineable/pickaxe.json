@@ -1,0 +1,149 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "mekanism_bm:blood_processor_normal",
+      "required": false
+    },
+    {
+      "id": "mekanism_bm:blood_processor_basic",
+      "required": false
+    },
+    {
+      "id": "mekanism_bm:blood_processor_advanced",
+      "required": false
+    },
+    {
+      "id": "mekanism_bm:blood_processor_elite",
+      "required": false
+    },
+    {
+      "id": "mekanism_bm:blood_processor_ultimate",
+      "required": false
+    },
+    {
+      "id": "mekanism_bm:blood_processor_absolute",
+      "required": false
+    },
+    {
+      "id": "mekanism_bm:blood_processor_supreme",
+      "required": false
+    },
+    {
+      "id": "mekanism_bm:blood_processor_cosmic",
+      "required": false
+    },
+    {
+      "id": "mekanism_bm:blood_processor_infinite",
+      "required": false
+    },
+    {
+      "id": "mekanism_bm:blood_processor_overclocked",
+      "required": false
+    },
+    {
+      "id": "mekanism_bm:blood_processor_quantum",
+      "required": false
+    },
+    {
+      "id": "mekanism_bm:blood_processor_dense",
+      "required": false
+    },
+    {
+      "id": "mekanism_bm:blood_processor_multiversal",
+      "required": false
+    },
+    {
+      "id": "mekanism_bm:blood_processor_creative",
+      "required": false
+    },
+    {
+      "id": "mekanism_bm:blood_processor_absolute_overclocked",
+      "required": false
+    },
+    {
+      "id": "mekanism_bm:blood_processor_supreme_quantum",
+      "required": false
+    },
+    {
+      "id": "mekanism_bm:blood_processor_cosmic_dense",
+      "required": false
+    },
+    {
+      "id": "mekanism_bm:blood_processor_infinite_multiversal",
+      "required": false
+    },
+    {
+      "id": "mekanism_bm:blood_altar_factory_normal",
+      "required": false
+    },
+    {
+      "id": "mekanism_bm:blood_altar_factory_basic",
+      "required": false
+    },
+    {
+      "id": "mekanism_bm:blood_altar_factory_advanced",
+      "required": false
+    },
+    {
+      "id": "mekanism_bm:blood_altar_factory_elite",
+      "required": false
+    },
+    {
+      "id": "mekanism_bm:blood_altar_factory_ultimate",
+      "required": false
+    },
+    {
+      "id": "mekanism_bm:blood_altar_factory_absolute",
+      "required": false
+    },
+    {
+      "id": "mekanism_bm:blood_altar_factory_supreme",
+      "required": false
+    },
+    {
+      "id": "mekanism_bm:blood_altar_factory_cosmic",
+      "required": false
+    },
+    {
+      "id": "mekanism_bm:blood_altar_factory_infinite",
+      "required": false
+    },
+    {
+      "id": "mekanism_bm:blood_altar_factory_overclocked",
+      "required": false
+    },
+    {
+      "id": "mekanism_bm:blood_altar_factory_quantum",
+      "required": false
+    },
+    {
+      "id": "mekanism_bm:blood_altar_factory_dense",
+      "required": false
+    },
+    {
+      "id": "mekanism_bm:blood_altar_factory_multiversal",
+      "required": false
+    },
+    {
+      "id": "mekanism_bm:blood_altar_factory_creative",
+      "required": false
+    },
+    {
+      "id": "mekanism_bm:blood_altar_factory_absolute_overclocked",
+      "required": false
+    },
+    {
+      "id": "mekanism_bm:blood_altar_factory_supreme_quantum",
+      "required": false
+    },
+    {
+      "id": "mekanism_bm:blood_altar_factory_cosmic_dense",
+      "required": false
+    },
+    {
+      "id": "mekanism_bm:blood_altar_factory_infinite_multiversal",
+      "required": false
+    }
+  ]
+}

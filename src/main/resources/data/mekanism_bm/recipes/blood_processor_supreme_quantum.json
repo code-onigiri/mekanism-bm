@@ -1,0 +1,31 @@
+{
+  "type": "mekanism_bm:upgrade",
+  "pattern": [
+    " S ",
+    "CPC",
+    " I "
+  ],
+  "key": {
+    "P": {
+      "item": "mekanism_bm:blood_processor_absolute_overclocked"
+    },
+    "I": {
+      "item": "emextras:supreme_quantum_tier_installer"
+    },
+    "S": {
+      "item": "bloodmagic:blankslate"
+    },
+    "C": {
+      "item": "emextras:supreme_quantum_control_circuit"
+    }
+  },
+  "result": {
+    "item": "mekanism_bm:blood_processor_supreme_quantum"
+  },
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "emextras"
+    }
+  ]
+}

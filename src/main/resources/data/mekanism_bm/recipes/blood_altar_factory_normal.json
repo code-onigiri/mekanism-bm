@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "AOA",
+    "CBC",
+    "RSR"
+  ],
+  "key": {
+    "A": {
+      "item": "mekanism:alloy_infused"
+    },
+    "O": {
+      "item": "bloodmagic:weakbloodorb"
+    },
+    "C": {
+      "item": "mekanism:basic_control_circuit"
+    },
+    "B": {
+      "item": "bloodmagic:altar"
+    },
+    "R": {
+      "item": "minecraft:redstone"
+    },
+    "S": {
+      "item": "mekanism:steel_casing"
+    }
+  },
+  "result": {
+    "item": "mekanism_bm:blood_altar_factory_normal"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "loader": "forge:composite",
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "mekanism:block/enrichment_chamber/front"
+  },
+  "children": {
+    "base": {
+      "parent": "mekanism:block/enrichment_chamber_active"
+    },
+    "inset": {
+      "parent": "mekanism_bm:block/vessel_active"
+    }
+  }
+}

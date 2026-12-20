@@ -1,0 +1,70 @@
+plugins {
+    id 'java'
+    id 'net.minecraftforge.gradle' version '6.0.54'
+}
+
+group = 'dev.codeonigiri.mekanism_bm'
+version = '0.1.0-dev'
+base.archivesName = 'mekanism_bm-forge-1.20.1'
+java.toolchain.languageVersion = JavaLanguageVersion.of(17)
+
+repositories {
+    ivy {
+        url = 'https://github.com/code-onigiri/mek-tier-lib/releases/download/'
+        patternLayout { artifact 'v[revision]-forge-1.20.1/[module]-forge-1.20.1-[revision].[ext]' }
+        metadataSources { artifact() }
+        content { includeModule 'dev.codeonigiri', 'mek_tier_lib' }
+    }
+    mavenCentral()
+    maven { url = 'https://modmaven.dev'; content { includeGroup 'mekanism' } }
+    maven { url = 'https://cursemaven.com/'; content { includeGroup 'curse.maven' } }
+    maven { url = 'https://api.modrinth.com/maven'; content { includeGroup 'maven.modrinth' } }
+}
+
+def clientRun = gradle.startParameter.taskNames.any { it.tokenize(':').last() == 'runClient' }
+dependencies {
+    minecraft 'net.minecraftforge:forge:1.20.1-47.4.0'
+    implementation fg.deobf('mekanism:Mekanism:1.20.1-10.4.16.80')
+    implementation fg.deobf('dev.codeonigiri:mek_tier_lib:0.1.0')
+    implementation fg.deobf('curse.maven:blood-magic-224791:8516586') // 3.3.8-50
+    runtimeOnly fg.deobf('curse.maven:patchouli-306770:7731017') // 1.20.1-85 Forge
+    ['curse.maven:jei-238222:9394360', 'maven.modrinth:jade:Fsg63VLw'].each { mod ->
+        if (clientRun || project.hasProperty('withCompat')) implementation fg.deobf(mod)
+        else compileOnly fg.deobf(mod)
+    }
+    if (clientRun || project.hasProperty('withFactoryAddonTiers')) {
+        runtimeOnly fg.deobf('mekanism:Mekanism:1.20.1-10.4.16.80:generators')
+        runtimeOnly fg.deobf('curse.maven:mekanism-extras-1026040:8247562')
+        runtimeOnly fg.deobf('curse.maven:evolved-mekanism-1230085:9352796')
+        runtimeOnly fg.deobf('curse.maven:iglee-library-541199:6987117')
+        runtimeOnly fg.deobf('curse.maven:evolved-mekanism-extras-1268159:9487943')
+    }
+}
+
+minecraft {
+    mappings channel: 'official', version: '1.20.1'
+    runs {
+        configureEach {
+            workingDirectory file("run/${name}")
+            property 'mixin.env.remapRefMap', 'true'
+            property 'mixin.env.refMapRemappingFile', file('build/createSrgToMcp/output.srg').absolutePath
+            mods { mekanism_bm { source sourceSets.main } }
+        }
+        client {
+            if (project.hasProperty('quickPlayWorld')) args '--quickPlaySingleplayer', project.property('quickPlayWorld')
+        }
+        server { args '--nogui' }
+        gameTestServer {
+            property 'forge.enabledGameTestNamespaces', 'mekanism_bm'
+            mods { mekanism_bm { source sourceSets.test } }
+        }
+    }
+}
+
+processResources {
+    from('docs/Mekanized-Blood-Magic.png')
+    inputs.property 'version', project.version
+    filesMatching('META-INF/mods.toml') { expand version: project.version }
+}
+
+jar.finalizedBy 'reobfJar'

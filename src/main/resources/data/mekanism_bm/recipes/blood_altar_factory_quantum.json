@@ -1,0 +1,31 @@
+{
+  "type": "mekanism_bm:upgrade",
+  "pattern": [
+    " S ",
+    "CPC",
+    " I "
+  ],
+  "key": {
+    "P": {
+      "item": "mekanism_bm:blood_altar_factory_overclocked"
+    },
+    "I": {
+      "item": "evolvedmekanism:quantum_tier_installer"
+    },
+    "S": {
+      "item": "bloodmagic:blankslate"
+    },
+    "C": {
+      "item": "evolvedmekanism:quantum_control_circuit"
+    }
+  },
+  "result": {
+    "item": "mekanism_bm:blood_altar_factory_quantum"
+  },
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "evolvedmekanism"
+    }
+  ]
+}

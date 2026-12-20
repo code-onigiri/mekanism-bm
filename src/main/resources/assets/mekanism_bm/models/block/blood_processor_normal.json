@@ -1,0 +1,15 @@
+{
+  "loader": "forge:composite",
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "mekanism:block/crusher/front"
+  },
+  "children": {
+    "base": {
+      "parent": "mekanism:block/crusher"
+    },
+    "inset": {
+      "parent": "mekanism_bm:block/chopper"
+    }
+  }
+}

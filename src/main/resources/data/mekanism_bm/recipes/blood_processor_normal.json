@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "AOA",
+    "CBC",
+    "RSR"
+  ],
+  "key": {
+    "A": {
+      "item": "mekanism:alloy_infused"
+    },
+    "O": {
+      "item": "bloodmagic:sacrificialdagger"
+    },
+    "C": {
+      "item": "mekanism:basic_control_circuit"
+    },
+    "B": {
+      "item": "mekanism:crusher"
+    },
+    "R": {
+      "item": "minecraft:redstone"
+    },
+    "S": {
+      "item": "mekanism:steel_casing"
+    }
+  },
+  "result": {
+    "item": "mekanism_bm:blood_processor_normal"
+  }
+}
